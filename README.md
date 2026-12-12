@@ -1,7 +1,7 @@
 # ropex
 
 A dependency-free **x86 (32-bit) ROP gadget finder and helper** for OSED prep.
-It parses ropper / rp++ / ROPgadget dumps and lets you find gadgets by their
+It parses ropper / rp++ (Maybe, haven't tested yet) / ROPgadget dumps and lets you find gadgets by their
 *semantic effect*, describe a gadget, and check bad characters.
 
 > ropex is a **helper, not an exploit tool**. It finds and describes gadgets and
